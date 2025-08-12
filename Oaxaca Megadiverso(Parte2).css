@@ -1,0 +1,680 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+html{
+    font-size: 62.5%;
+}
+:root{
+--body-font:'Berlin Sans FB';
+--big-font:3rem;
+--normal-font:1.6rem;
+
+--font-regular:400;
+--font-medium:500;
+--font-semi-bold:600;
+
+--z-overlay:10;
+--z-fixed:100;
+}
+
+body{
+    font-family: --var(--body-font);
+    font-size: var(--normal-font);
+    font-weight: var(--font-regular);
+}
+
+ .navbar ul li a:hover{
+    background: rgba(255,255,255,0.4);
+    transition: 0.4 all ease;
+ 
+}
+
+.wrapper .navbar{
+       display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: var(--z-fixed);
+    top: 0;
+    position: fixed;
+    width: 100%;
+    height: 7vh;
+    background: linear-gradient(to top , transparent,hsla(183,91%,47%,0.4),hsla(183,91%,47%,0.6));
+    border-top: 1px solid rgba(255,255,255,0.5);
+    bottom: 2rem;
+
+}
+
+.wrapper .navbar ul li{
+    display: inline-flex;
+  text-transform: uppercase;
+    font-weight: bold;
+
+}
+.wrapper .navbar .logo p{
+    text-decoration: none;
+    
+    font-size: var(--big-font);
+    font-weight: var(--font-semi-bold);
+    
+}
+.wrapper .navbar .logo{
+    padding: 5rem 10%;
+}
+.wrapper .navbar .logo img{
+margin-top: 50px;
+}
+.wrapper .navbar ul li a{
+    text-decoration: none;
+  color: #fff;
+
+    font-size: 1.8rem;
+    font-weight: var(--font-medium);
+    padding: 0.9rem 1.5rem;
+}
+.ham-menu-bar{
+    color: white;
+    font-size: 2.8rem;
+    top: 1rem;
+    position: fixed;
+    right: 5rem;
+    cursor: pointer;
+    display: none;
+}
+#ham-menu{
+    display: none;
+}
+
+@media(max-width: 1060px)
+{
+.wrapper .navbar{
+    background: transparent;
+
+}
+.wrapper .navbar ul{
+    max-width: 45%;
+
+    display: flex;
+    flex-direction: column;
+    top: 0;
+    position: fixed;
+    height: 100vh;
+    background: var(--j);
+    background-size: cover;
+    opacity: 0.9;
+    width: 40rem;
+    font-size: 1.7rem;
+    align-items: center;
+    padding: 15rem 0 0 0;
+    transition: 0.5s all ease;
+    right: -100%;
+    color: white;
+    border-bottom-left-radius: 150rem;
+}
+.navbar ul li a {
+    margin: 1rem 3rem;
+    padding: 1rem;
+
+
+}
+.wrapper .navbar ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.8rem;
+    font-weight: var(--font-medium);
+    padding: 0.9rem 1.5rem;
+  border: 1px solid #fff;
+background: transparent;
+border-radius: 15px;
+transition: 0.5s;
+}
+
+.navbar ul li a:hover{
+    background: rgba(255,255,255,0.4);
+    transition: 0.4 all ease;
+    color: white;
+    transform:scale(1.3);
+}
+.ham-menu-bar{
+    display: block;
+    z-index: var(--z-overlay);
+    transition: 0.1s;
+}
+.ham-menu-bar:hover{
+
+    transform: rotate(180deg) scale(1.4);
+}
+#ham-menu:checked~ul{
+    right: 0;
+}
+}
+
+.box{
+    position: relative;
+    width: 100%;
+    height: 640px;
+    background: #1c1c1c;
+    overflow: hidden;
+
+}
+.box::before{
+content: '';
+position: absolute;
+top: -200px;
+left: 0;
+align-items: center;
+width: 50%;
+height: 500px;
+background: linear-gradient(0deg,transparent,#45f3ff,
+    #45f3ff);
+transform-origin: bottom right;
+animation: animate 6s linear infinite;
+}
+
+.box::after{
+content: '';
+position: absolute;
+top: -200px;
+left: 0;
+align-items: center;
+width: 50%;
+height: 500px;
+background: linear-gradient(0deg,transparent,#45f3ff,
+    #45f3ff);
+transform-origin: bottom right;
+animation: animate 6s linear infinite;
+animation-delay: -3s;
+}
+
+@keyframes animate
+{
+    0%{
+        transform: rotate(0deg);
+    }
+   100%{
+        transform: rotate(360deg);
+    }
+}
+
+.form{
+    position: absolute;
+    inset:4px;
+    border-radius: 5px;
+    background: var(--j);
+    background-size: cover;
+    border-radius: 8px;
+    
+    z-index: 10;
+    
+    display: flex;
+    flex-direction: column;
+    background-attachment: fixed;
+}
+.form h2{
+    color: #45f3ff;
+    font-family: Copperplate Gothic Bold;
+    text-align: center;
+}
+ .contras2{
+    width: 100%;
+    height: 100%;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   background: rgba(0,0,0,.06);
+   opacity: 1;
+   text-align: center;
+   transition: .5s;
+}
+ .contras2 h2{
+    color: rgba(255,255,255,.8);
+    margin: 10px 0;
+    font-family: Copperplate Gothic Bold;
+    font-size: 50px;
+}
+.contras2 p{
+     color: rgba(255,255,255,.8);
+    margin: 10px 0;
+    font-size: 100px;
+    font-family: Edwardian Script ITC;
+}
+.contras2 a{
+        text-decoration: none;
+display: inline-block;
+padding: 10px;
+margin-top: 8px;
+color: #fff;
+border: 1px solid #2fb2cc;
+background: #2fb4cc;
+border-radius: 4px;
+transition: all 400ms ease;
+}
+.contras2 a:hover{
+    transform: scale(1.2);
+background: whitesmoke;
+color: #2fb2cc;
+border: 1px solid whitesmoke;
+box-shadow: 0 12px 16px rgba(0,0,0,0.4);
+}
+
+.Tlayuda{
+   
+margin-top: 50px;
+text-align: center;
+    letter-spacing: 4px;
+    font-family:'Raleway';
+color: #333;
+   font-size: 70px;
+font-weight: 500;
+}
+ .container2{
+
+    width: 100%;
+    display: flex;
+    max-width: 1200px;
+    
+    flex-wrap: wrap;
+    justify-content: center;
+   
+
+}
+.card{
+position: relative;
+    width: 220px;
+    height:220px;
+    margin: 150px;
+    margin-top: 45px;
+   
+}/*
+.wrap .card{
+    margin-left: -85px;
+}*/
+.card .face{
+    position: absolute;
+    width: 100%;
+    height:100%;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .5s;
+
+}
+.card .front{   
+    height: 145%;   
+    width: 115%;
+    box-shadow: 0 12px 16px rgba(0,0,0,0.4);
+     z-index: 50;
+
+}
+.card .front img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+
+    object-fit: cover;
+}
+.card .front h3{
+    position: absolute;
+    font-size: 25px;
+    letter-spacing: 1px;
+    bottom: 0;
+    width: 100%;
+    height: 85px;
+    color: #fff;
+    line-height: 45px;  
+    background: linear-gradient(to top , rgba(255,255,255,0.8),rgba(255,255,255,0.2));
+    text-shadow: 0 12px 16px rgba(0,0,0,0.4);
+    text-align: center;
+}
+.card .back{
+    position: absolute;   
+    width: 100%;
+    height: 120%;
+    background: #fff;
+    background-size: cover;
+     left: 0;
+    bottom: 0;
+    right: 0;
+    top: 10px;
+    padding: 15px;
+  color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+    box-shadow: 0 12px 16px rgba(0,0,0,0.4);
+      
+    transition: all 400ms ease;
+    border-radius: 10px;
+
+}
+.card .back .head{
+    padding: 5px 0;
+    border-bottom: solid 1px #bc8811;
+}
+.card .back .head p{
+    text-align: center;
+}
+.card .back .head .title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #bc8811;
+}
+.card .back .head .descripcion{
+    display: flex;
+    gap: 10px;
+}
+.card .back .head .descripcion .item{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.card .back .head .descripcion .item h1{
+    color: #bc8811;
+    font-size: 15px;
+}
+.card .back .head .descripcion .item p{
+    font-size: 13px;
+}
+.card .back .content{
+    margin-top: 15px;
+}
+.card .back .content p{
+    text-align: center;
+}
+.card .back .content .lista{
+    padding: 10px 15px;
+}
+.card .back .content li{
+    font-size:14px;
+    margin-bottom: 5px;
+}
+.card .back .action .btn{
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    background: #bc8811;
+    display: block;
+    margin-top: 10px;
+transition: all 400ms ease;
+}
+.card .back .action .btn:hover{
+background: whitesmoke;
+color: #bc8811;
+border: 1px solid #bc8811;
+
+}
+.card:hover .back {
+    left: 115%;
+}
+@media(max-width: 1060px)
+{
+    .card{
+position: relative;
+    width: 220px;
+    height:220px;
+    margin: 130px;
+    margin-top: 45px;
+   
+}
+.card .front{   
+    height: 125%;   
+    width: 95%;
+    box-shadow: 0 12px 16px rgba(0,0,0,0.4);
+     z-index: 50;
+     margin-left: -60px;
+}
+.card .back{   
+    width: 80%;
+    height: 100%;
+ margin-left: -60px;
+}
+.card:hover .back {
+    left: 95%;
+}
+
+.card .back .head .title{
+    font-size: 10px;
+    font-weight: 700;
+    color: #bc8811;
+}
+.card .back .head .descripcion{
+    display: flex;
+    gap: 8px;
+}
+.card .back .head .descripcion .item{
+    display: flex;
+    gap: 3px;
+    align-items: center;
+}
+.card .back .head .descripcion .item h1{
+    color: #bc8811;
+    font-size: 10px;
+}
+.card .back .head .descripcion .item p{
+    font-size: 9px;
+}
+.card .back .content{
+    margin-top: 10px;
+}
+.card .back .content p{
+    text-align: center;
+}
+.card .back .content .lista{
+    padding: 6px 8px;
+}
+.card .back .content li{
+    font-size:12px;
+    margin-bottom: 5px;
+}
+.card .back .action .btn{
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    background: #bc8811;
+    display: block;
+    margin-top: 10px;
+transition: all 400ms ease;
+}
+}
+ .Muestra{
+    margin-top: 50px;
+    width: 100%;
+    height: 640px;
+    background: var(--j);
+    background-size: cover;
+    
+    overflow: hidden;
+     background-attachment: fixed;
+}
+ .contras{
+    width: 100%;
+    height: 100%;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   background: rgba(0,0,0,.1);
+   opacity: 1;
+   text-align: center;
+   transition: .5s;
+}
+ .contras h2{
+    color: rgba(255,255,255,.8);
+    margin: 10px 0;
+    font-family: Copperplate Gothic Bold;
+    font-size: 50px;
+}
+.contras p{
+	 color: rgba(255,255,255,.8);
+    margin: 10px 0;
+    font-size: 20px;
+}
+.contras a{
+	    text-decoration: none;
+display: inline-block;
+padding: 10px;
+margin-top: 8px;
+color: #fff;
+border: 1px solid #2fb2cc;
+background: #2fb4cc;
+border-radius: 4px;
+transition: all 400ms ease;
+}
+.contras a:hover{
+    transform: scale(1.2);
+background: whitesmoke;
+color: #2fb2cc;
+border: 1px solid whitesmoke;
+box-shadow: 0 12px 16px rgba(0,0,0,0.4);
+}
+
+.Reseña{
+   font-family:'Raleway';
+    font-size: 80px;
+margin-top: 25px;
+color: #333;
+    font-weight: 100;
+    text-align: center;
+    letter-spacing: 5px;
+}
+.textReseña{
+font-family:'Raleway';
+    color: #333;
+
+    font-weight: 100;
+   margin-right: 200px;
+   margin-left: 200px;
+margin-top: 25px;
+text-align: justify;
+}
+@media(max-width: 1060px)
+{
+.textReseña{
+
+   margin: 80px;
+}
+}
+
+.media{
+
+width: 650px;
+height: 450px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit , minmax(270px, 1fr));
+    width: 80%;
+    margin: auto;
+    padding: 40px 0;
+ 
+}
+
+/*barrade direcciones*/
+.barra1{
+            margin-top: 50px;
+            width: 100%;
+            background: hsla(200,100%,50%,0.9);
+          
+        }
+    .barra1 .title{
+        text-align: center;
+         
+        font-family: Clarendon Blk BT ;
+        color: black;
+       font-size: 54px;
+        transition: 0.6s;
+    }
+    .barra1 .title:hover{
+        -webkit-text-stroke: 2px #fff;
+        text-shadow: 15px 30px 2px #fff;
+        color: transparent;
+        cursor: pointer;
+    }
+
+.barra1 p{
+text-align: left;
+    margin: 35px;
+     margin-top: 35px;
+    text-decoration: none;
+    cursor: pointer;
+
+    color: white; 
+    font-family: Baskerville Old Face;
+            }
+      .barra1 .nosotros{
+text-align: center;
+    margin: 35px;
+     margin-top: 35px;
+     font-size: 21px;
+    text-decoration: none;
+    cursor: pointer;
+
+    color: white; 
+    font-family: Baskerville Old Face;
+            }      
+    .barra1 .events{
+        text-align: right;
+        margin-top: -55px;
+        margin-right: 80px;
+        
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: white; 
+    font-family: Baskerville Old Face;
+
+
+            }
+
+.barra1 .events h4{
+
+  margin: 10px;
+    display: inline-flex;
+}
+@media(max-width: 1060px)
+{
+.barra1 .events{
+
+  margin-top: -45px;
+  text-align: center;
+
+}
+}
+            .barra1 .direcc{
+  
+align-items: center;
+    width: 100%;
+    display: flex;
+   
+    flex-wrap: wrap;
+    justify-content: center;
+
+    }
+    .barra1 .direcc img{
+    width: 50px;
+    height: 50px;
+    transition: 0.7s;
+   margin: 20px;
+filter: blur(.7px);
+border-radius: 100%;
+    }
+    .barra1 .direcc img:hover {
+        filter: blur(.0px);
+        transform: rotate(10deg) scale(1.7);
+    }
+        .barra1 i{
+        font-size: 45px;
+        color: #fff;
+        margin: 15px;
+        transition: 0.7s;
+    }
+      .barra1 i:hover{
+        transform: scale(1.4);
+        font-size: 45px;
+        color: #000;
+        text-align: center;
+        margin: 15px;
+    }

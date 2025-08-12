@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.sildereverybody{
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+.sildereverybody ul{
+
+    display: flex;
+    padding: 0;
+    width: 400%;
+    animation:  cambio 15s infinite alternate linear;
+}
+.sildereverybody li{
+    width: 100%;
+list-style: none;
+}
+.sildereverybody img{
+
+    width: 100%;
+}
+@keyframes cambio{
+    0%{margin-left: 0;}
+    20%{margin-left: 0;}
+
+25%{margin-left: -100%;}
+45%{margin-left: -100%;}
+
+50%{margin-left: -200%;}
+70%{margin-left: -200%;}
+
+75%{margin-left: -300%;}
+100%{margin-left: -300%;}
+}
+
+
+    .container{
+        margin-top: 40px;
+    width: 100%;
+    display: flex;
+    max-width: 1200px;
+    height: 300px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+}
+.container .card{
+width: 260px;
+height: 320px;
+margin: 20px;
+border-radius: 6px;
+overflow: hidden;
+background-image: #fff;
+box-shadow: 0 2px 2px rgba(0,0,0,0.2);
+cursor: default;
+text-align: center;
+transition: 0.55s;}
+.container .card:hover {
+    box-shadow: 0 12px 16px rgba(0,0,0,0.4);
+    background-color: rgba(0,0,0,0.4);
+    transform: translateY(-28px);
+    color: #fff;}
+.container .card img{
+    background-size: cover;
+    background: rgba(0,0,0,.4);
+    width: 330px;
+    height: 140px;
+    transition: .4s;
+}
+.container .card:hover img{
+    width: 330px;
+    height: 60px;
+}
+
+.container .card h3{
+    font-weight: 600;
+}
+.container .card p{
+    padding: 0 1rem;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.container .card a{
+    text-decoration: none;
+display: inline-block;
+padding: 10px;
+margin-top: 8px;
+color: #2fb2cc;
+border: 1px solid #2fb2cc;
+border-radius: 4px;
+transition: all 400ms ease;
+}
+
+.text{
+    margin-top: 35px;
+    transition: .2s;
+}
+.container .card:hover .text{
+    margin-top: -2px
+}
+.container .card a:hover{
+background: #2fb4cc;
+color: #fff;
+content: #fff;
+}
+            .titulo2{
+
+    cursor: pointer;
+    margin-top:40px; 
+    margin-left:510px; 
+    letter-spacing: 4px;
+    color: black; 
+    font-family: Baskerville Old Face;}
+    .galeria-contreras{
+    margin-top: 800px;
+    margin-left: 120px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit , minmax(350px, 1fr));
+    width: 80%;
+    margin: auto;
+    grid-gap: 10px;
+    padding: 40px 0;
+    overflow: hidden;
+}
+.galeria-contreras > a{
+display: block;
+position: relative;
+overflow: hidden;
+box-shadow: 0 0 6px rgba(0,0,0,.5);
+}
+.galeria-contreras img{
+    width: 100%;
+    vertical-align: top;
+    height: 150px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+.galeria-contreras a:hover img{
+    filter: blur(.2px);
+    transform: rotate(10deg) scale(1.4);
+}
+.luz-box{
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: transform .3s ease-in-out;
+    background: linear-gradient(to right , hsla(183,91%,47%,0.6),hsla(317,45%,52%,0.664));
+    width: 100%;
+    height: 100vh;
+    color: transparent;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0);
+}
+.luz-box img{
+    width: 75vw;
+    max-height: 70vh;
+    border-radius: 20px;
+}
+.luz-box img:hover {
+    background-color: hsla(203,91%,47%,0.6);
+}
+.luz-box:target{
+    transform: scale(1);
+}
+.close{
+    display: block;
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    color: #fff;
+    font-size: 40px;
+    font-family:Berlin Sans FB Demi;
+    text-decoration: none;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+}
+.next:hover{
+    color: #2fb4cc;
+}
+.close:hover{
+    color: #2fb4cc;
+}
+.next{
+    display: block;  
+    font-size: 40px;
+    color: #fff;
+    height: 30px;
+    width: 30px;
+    line-height: 30px;
+    text-decoration: none;
+    text-align: center;
+}
+@media screen and (max-width: 400px){
+    .galeria-contreras{
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+    }
+    .close{
+        top: 20px;
+        right: 20px;
+    }
+}
+.titulo3{
+    cursor: pointer;
+    margin-top:10px; 
+    left:590px; 
+    letter-spacing: 4px;
+    color: black; 
+    font-family: Baskerville Old Face;}
+    .contenidopueblomag{
+    cursor: pointer;
+    text-align: center;
+    margin-top:50px; 
+    left:200px; 
+    color: black; 
+    font-family: Baskerville Old Face;
+    }
+              .icono1{
+        left: 100px;
+        margin-top: 10px;
+        cursor: pointer;
+            }
+                .icono2{
+        left: 390px;
+        margin-top: 10px;
+        cursor: pointer;
+            }
+                .icono3{
+        left: 670px;
+        margin-top: 10px;
+        cursor: pointer;
+            }
+                    .icono4{
+        left: 950px;
+        margin-top: 10px;
+        cursor: pointer;
+            }
+            .icono1:hover{
+         transform: rotate(-35deg);
+     -webkit-box-shadow: 10px 10px 9px #3b3e3c;
+    }
+    .icono2:hover{
+         transform: rotate(-35deg);
+     -webkit-box-shadow: 10px 10px 9px #3b3e3c;
+    }
+    .icono3:hover{
+         transform: rotate(-35deg);
+     -webkit-box-shadow: 10px 10px 9px #3b3e3c;
+    }
+    .icono4:hover{
+         transform: rotate(-35deg);
+     -webkit-box-shadow: 10px 10px 9px #3b3e3c;
+    }
+        .barra1{
+            width: 100%;
+            height: 200px;
+            margin-top: 70px;
+            left: 0;
+            background: hsla(200,100%,50%,0.9);
+            display: flex;}
+            .sujerencia{
+    cursor: pointer;
+    text-align: center;
+    margin-top:40px; 
+    left:100px; 
+    color: white; 
+    font-family: Baskerville Old Face;
+            }
+                               .sujerencia2{
+    cursor: pointer;
+    text-align: center;
+    margin-top:90px; 
+    left:950px; 
+    letter-spacing: 3px; 
+    color: white; 
+    font-family: Baskerville Old Face;
+            }
+                   .sujerencia3{
+    cursor: pointer;
+    text-align: center;
+    margin-top:90px; 
+    left:1050px;
+    letter-spacing: 3px; 
+    color: white; 
+    font-family: Baskerville Old Face;
+            }
+            .direcc{
+                position: absolute;
+        left: 250px;
+        top: 1810px;
+
+    }
+    .direcc img{
+    width: 50px;
+    height: 50px;
+    transition: 0.7s;
+    margin: 20px;
+filter: blur(.7px);
+border-radius: 17px;
+    }
+    .direcc img:hover {
+        filter: blur(.0px);
+        transform: rotate(10deg) scale(1.7);
+    }

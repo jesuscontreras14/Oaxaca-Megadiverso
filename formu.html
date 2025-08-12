@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="formu.css">
+			<script type="text/javascript">
+				function triangulo(){
+			var base=document.getElementById("base").value;
+			var  altura=document.getElementById(" altura").value;
+			var resultadox1
+			var resultadox1=base*altura;
+			var areatri=(parseInt(resultadox1)/2);
+			document.getElementById("resultado").innerHTML=areatri;
+		}
+            function rectangulo(){
+  		   var base=document.getElementById("base").value;
+			var  altura=document.getElementById(" altura").value;
+			var areatrec=base*altura;
+			document.getElementById("resultado2").innerHTML=areatrec;
+		}
+           function circulo(){
+			var pi=3.1415926535897932384626433832795;
+			var radio=document.getElementById("radio").value;
+			var resultadox1
+			var resultadox1=radio*radio;
+			var areacirculo=pi * resultadox1;
+			document.getElementById("resultado3").innerHTML=areacirculo;
+		}
+		function clean(){
+			var base=document.getElementById("base").clean;
+			var  altura=document.getElementById(" altura").clean;
+			var radio=document.getElementById("radio").clean;
+		}
+	</script>
+</head>
+<body>
+<div class="box">
+	<div class="form">
+		<h2>Calculadora CRs</h2>
+			<div class="inputbox">
+		<input type="text" id="base" required="required" >
+		<span>Base</span>
+		<i></i>
+	</div>
+		<div class="inputbox">
+		<input type="text" id=" altura" required="required" >
+		<span>Altura</span>
+		<i></i>
+	</div>
+			<div class="inputbox">
+		<input type="text" id="radio" required="required" >
+		<span>Radio</span>
+		<i></i>
+	</div>
+		<div class="links">
+		<a href="#">Contreras password</a>
+		<a href="#">signupCRS</a>
+	</div>
+	<button onclick="triangulo()">Mostrar area del triángulo</button><br>
+<button onclick="rectangulo()">Mostrar area del rectángulo</button><br>
+<button onclick="circulo()">Mostrar area del círculo</button><br>
+
+<label>Área "Triángulo"</label><br>
+<p id="resultado"></p>
+<label>Área "Rectángulo"</label><br>
+<p id="resultado2"></p>
+<label>Área "Círculo"</label><br>
+<p id="resultado3"></p>
+	</div>
+</div>
+</body>
+</html>
